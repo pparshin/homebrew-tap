@@ -1,6 +1,6 @@
 cask "zond" do
-  version "1.0.0"
-  sha256 "064f54100dbddfc0f44d4b17824f9548c8221bf32d1bf238d502036efebc5735"
+  version "1.0.2"
+  sha256 "71977d6a9d4049225abf528b7d8b9d033178b5d17e2a1663a0b8d965da09b035"
 
   url "https://github.com/pparshin/zond/releases/download/v#{version}/Zond-#{version}-darwin.dmg"
   name "Zond"
